@@ -1,7 +1,9 @@
 /* ==========================================================
    MARINE ROAD GARAGE（MRG）公式サイト スタイル
-   - 色・フォント・余白は CSS変数（:root）で一元管理
-   - セクションごとにコメントで区切ってあるので、修正箇所を探しやすい
+   デザインシステム（オーサムデザインスキルスの考え方で統一）
+   - 色・フォント・余白・角丸はすべて :root のトークンで一元管理
+   - 余白は 8px グリッド（--space-*）、文字サイズは段階スケール
+   - 見出し・キャッチは途中で切れないよう改行を制御（.keep / keep-all）
    ========================================================== */
 
 :root {
@@ -18,10 +20,21 @@
   --font-display: "Archivo", "Zen Kaku Gothic New", sans-serif;
   --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
 
+  /* 余白スケール（8pxグリッド） */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 120px;
+
   /* レイアウト */
   --wrap: 1120px;
   --header-h: 72px;
   --radius: 14px;
+  --radius-lg: 20px;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -35,10 +48,26 @@ body {
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  /* 日本語の不自然な改行・文字切れを防ぐ */
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+::selection { background: var(--gold); color: #fff; }
+/* 途中で改行させたくない文節に付ける */
+.keep { display: inline-block; }
+h1, h2, h3, .section-catch, .hero-catch, .floor-title {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 img { max-width: 100%; display: block; }
 a { color: inherit; }
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
 
 .wrap {
   max-width: var(--wrap);
@@ -188,23 +217,33 @@ a { color: inherit; }
 .hero-theme {
   font-family: var(--font-display);
   font-weight: 800;
-  letter-spacing: .34em;
+  letter-spacing: .3em;
   color: var(--gold);
   margin: 22px 0 14px;
-  font-size: clamp(.8rem, 2.4vw, 1.05rem);
+  font-size: clamp(.78rem, 2.4vw, 1.05rem);
+  white-space: nowrap;
 }
 .hero-catch {
   font-size: clamp(1.15rem, 3.4vw, 1.7rem);
   font-weight: 900;
   letter-spacing: .06em;
+  line-height: 1.6;
 }
 .hero-note {
   position: absolute;
   right: 24px;
-  bottom: 96px;
+  bottom: 28px;
   z-index: 1;
   font-size: .75rem;
   opacity: .85;
+}
+@media (max-width: 560px) {
+  .hero-inner { padding-bottom: 120px; }
+  .hero-theme { letter-spacing: .14em; font-size: .8rem; }
+  .hero-catch { font-size: 1.28rem; }
+  .hero-badge { font-size: .78rem; letter-spacing: .08em; padding: 6px 14px; }
+  .hero-note { bottom: auto; top: calc(var(--header-h) + 8px); right: 16px; }
+  .logo-sub { letter-spacing: .22em; }
 }
 .scroll-hint {
   position: absolute;
@@ -258,9 +297,15 @@ a { color: inherit; }
 /* ===== セクション共通 ===== */
 .section {
   position: relative;
-  padding: 120px 0;
+  padding: var(--space-8) 0;
   scroll-margin-top: var(--header-h);
   overflow: hidden;
+}
+@media (max-width: 700px) {
+  .section { padding: var(--space-7) 0; }
+  .access { padding: var(--space-7) 0; }
+  .ghost { font-size: 4.6rem; top: 24px; }
+  .section-head { margin-bottom: var(--space-5); }
 }
 .section-alt { background: var(--bg-alt); }
 .ghost {
@@ -377,11 +422,17 @@ figcaption {
   padding: 16px 2px;
   border-bottom: 1px solid rgba(26,29,30,.14);
 }
-.price-name { font-weight: 900; font-size: 1.05rem; white-space: nowrap; }
+.price-name { font-weight: 900; font-size: 1.05rem; }
 .price-dots {
   flex: 1;
+  min-width: 24px;
   border-bottom: 2px dotted rgba(166,127,69,.55);
   transform: translateY(-4px);
+}
+@media (max-width: 560px) {
+  .price-list li { gap: 10px; padding: 14px 2px; }
+  .price-name { font-size: .98rem; }
+  .price-value { font-size: 1.55rem; }
 }
 .price-value {
   font-family: var(--font-display);
@@ -392,35 +443,38 @@ figcaption {
 }
 .price-unit { font-size: .8rem; color: var(--ink-soft); white-space: nowrap; }
 
-/* セキュリティ（ALSOKフロー） */
+/* セキュリティ（ALSOKフロー）：ボタンに見えない番号付きリスト */
 .security {
   background: var(--ink);
   color: var(--paper);
-  border-radius: var(--radius);
-  padding: 26px 28px;
-  margin-top: 32px;
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  margin-top: var(--space-4);
 }
-.security-title { font-weight: 900; margin-bottom: 16px; }
-.flow {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  align-items: center;
-  font-size: .92rem;
-  font-weight: 700;
-}
+.security-title { font-weight: 900; margin-bottom: var(--space-2); line-height: 1.6; }
+.flow { list-style: none; }
 .flow li {
-  border: 1px solid rgba(251,249,244,.4);
-  border-radius: 999px;
-  padding: 5px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  font-weight: 700;
+  border-top: 1px solid rgba(251,249,244,.18);
 }
-.flow li:not(:last-child)::after {
-  content: "→";
-  margin-left: 20px;
-  margin-right: -10px;
-  color: var(--gold);
-  border: none;
+.flow li:first-child { border-top: none; }
+.flow-num {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: .85rem;
+  color: var(--ink);
+  background: var(--gold);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 /* ===== 02 ラウンジ ===== */
@@ -445,8 +499,8 @@ figcaption {
 .checkin {
   background: var(--ink);
   color: var(--paper);
-  border-radius: calc(var(--radius) + 6px);
-  padding: 48px;
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
 }
 .checkin-title {
   font-family: var(--font-display);
@@ -454,7 +508,7 @@ figcaption {
   font-size: clamp(1.6rem, 4.5vw, 2.4rem);
   letter-spacing: .06em;
 }
-.checkin-sub { color: var(--gold); font-weight: 700; margin: 8px 0 36px; }
+.checkin-sub { color: var(--gold); font-weight: 700; margin: 8px 0 36px; line-height: 1.7; }
 .steps {
   list-style: none;
   display: grid;
@@ -561,7 +615,7 @@ figcaption {
 .line-card {
   background: var(--paper);
   color: var(--ink);
-  border-radius: calc(var(--radius) + 6px);
+  border-radius: var(--radius-lg);
   padding: 36px 32px;
   text-align: center;
 }
