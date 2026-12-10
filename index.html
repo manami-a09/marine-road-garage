@@ -4,21 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MARINE ROAD GARAGE｜鴨川のバイクガレージ＆コミュニティラウンジ</title>
-<meta name="description" content="海の街に、趣味でつながる新しい居場所。千葉県鴨川市に2027年5月オープン予定のMARINE ROAD GARAGE（MRG）。屋内型月極バイクガレージ、コミュニティラウンジ、サーフショップ＆バイカーラウンジ。">
+<meta name="description" content="海の街に、趣味でつながる新しい居場所。MARINE ROAD GARAGE（MRG）は、千葉県鴨川市に2027年5月オープン予定のバイクガレージ＆コミュニティラウンジです。MOTORCYCLE / SURF / COMMUNITY。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- ===== Header（固定ナビゲーション） ===== -->
+<!-- ===== ヘッダー（固定） ===== -->
 <header class="site-header" id="siteHeader">
-  <a class="logo" href="#top">MRG <span>/ KAMOGAWA</span></a>
+  <a class="logo" href="#top">
+    <span class="logo-main">MRG</span>
+    <span class="logo-sub">MARINE ROAD GARAGE</span>
+  </a>
   <nav class="global-nav" aria-label="メインナビゲーション">
     <a href="#garage">Garage</a>
     <a href="#lounge">Lounge</a>
-    <a href="#floor">Surf &amp; Biker</a>
+    <a href="#surf">Surf &amp; Biker</a>
     <a href="#access">Access</a>
   </nav>
   <a class="header-cta" href="#access">Contact</a>
@@ -26,197 +29,224 @@
 
 <main id="top">
 
-  <!-- ===== Hero ===== -->
+  <!-- ===== ヒーロー（フルスクリーン） ===== -->
   <section class="hero">
-    <img class="hero-img" src="images/exterior.jpg" alt="MARINE ROAD GARAGE 建物外観（完成イメージ）">
+    <img class="hero-bg" src="images/exterior.jpg" alt="MARINE ROAD GARAGE 建物外観（完成イメージ）">
     <div class="hero-shade"></div>
-    <div class="hero-copy">
-      <p class="hero-open">2027年5月 オープン予定 ｜ 千葉県鴨川市</p>
+    <div class="hero-inner">
+      <p class="hero-badge">2027年5月 オープン予定 ｜ 千葉県鴨川市</p>
       <h1 class="hero-title">MARINE ROAD<br>GARAGE</h1>
-      <p class="hero-theme">MOTORCYCLE <span>/</span> SURF <span>/</span> COMMUNITY</p>
-      <p class="hero-lead">海の街に、趣味でつながる新しい居場所。</p>
+      <p class="hero-theme">MOTORCYCLE&nbsp;&nbsp;/&nbsp;&nbsp;SURF&nbsp;&nbsp;/&nbsp;&nbsp;COMMUNITY</p>
+      <p class="hero-catch">海の街に、趣味でつながる新しい居場所。</p>
     </div>
     <p class="hero-note">※ 写真は完成イメージです</p>
+    <a class="scroll-hint" href="#garage" aria-label="下へスクロール"><span>SCROLL</span></a>
   </section>
 
-  <!-- ===== 01 / MOTORCYCLE GARAGE ===== -->
+  <!-- ===== マーキー帯 ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>MOTORCYCLE — SURF — COMMUNITY — KAMOGAWA —&nbsp;</span>
+      <span>MOTORCYCLE — SURF — COMMUNITY — KAMOGAWA —&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ===== 01 MOTORCYCLE GARAGE ===== -->
   <section class="section" id="garage">
-    <p class="section-label">MRG / KAMOGAWA</p>
-    <h2 class="section-title"><span class="section-num">01 /</span> MOTORCYCLE GARAGE</h2>
-    <p class="section-catch">愛車と過ごす、特別なガレージ。</p>
-
-    <figure class="section-photo">
-      <img src="images/garage.jpg" alt="屋内型バイクガレージの室内（完成イメージ）">
-      <figcaption>完成イメージ</figcaption>
-    </figure>
-
-    <p class="section-body">屋内型の月極バイクガレージ。大切な愛車の保管と、バイクを通じた仲間との交流を楽しめる空間へ。</p>
-
-    <div class="price-grid price-grid-2">
-      <div class="price-card">
-        <p class="price-name">STANDARD</p>
-        <p class="price-value">¥22,000</p>
-        <p class="price-unit">月額・予定料金</p>
+    <span class="ghost" aria-hidden="true">GARAGE</span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-num">01</p>
+        <h2 class="section-title">MOTORCYCLE GARAGE</h2>
+        <p class="section-catch">愛車と過ごす、特別なガレージ。</p>
       </div>
-      <div class="price-card">
-        <p class="price-name">PREMIUM</p>
-        <p class="price-value">¥27,500</p>
-        <p class="price-unit">月額・予定料金</p>
-      </div>
-    </div>
-
-    <div class="feature-box">
-      <p>全10区画を計画。防犯設備・収納設備の導入を予定。</p>
-      <p>ALSOKによる会員認証・入退館管理を導入予定。</p>
-      <p class="flow">会員認証 <span>→</span> 解錠 <span>→</span> 出入庫 <span>→</span> 自動施錠・警備再開</p>
-    </div>
-    <p class="note">※ 区画・設備・料金は開業前の計画です。</p>
-  </section>
-
-  <!-- ===== 02 / COMMUNITY LOUNGE ===== -->
-  <section class="section section-alt" id="lounge">
-    <p class="section-label">MRG / KAMOGAWA</p>
-    <h2 class="section-title"><span class="section-num">02 /</span> COMMUNITY LOUNGE</h2>
-    <p class="section-catch">集う、遊ぶ、楽しむ。自由なレンタル空間。</p>
-    <p class="floor-tag">2F&nbsp;&nbsp;COMMUNITY LOUNGE</p>
-
-    <figure class="section-photo">
-      <img src="images/lounge.jpg" alt="コミュニティラウンジ（完成イメージ）">
-      <figcaption>完成イメージ</figcaption>
-    </figure>
-
-    <p class="section-body">ビリヤードや大型モニターを備えた交流スペースを計画。仲間との集まり、スポーツ観戦、料理教室や貸切イベントに。料理教室・スポーツ観戦・地域交流にも。</p>
-
-    <h3 class="price-heading">PRICE｜個人利用</h3>
-    <div class="price-grid price-grid-3">
-      <div class="price-card">
-        <p class="price-name">一般</p>
-        <p class="price-value">¥3,500</p>
-        <p class="price-unit">4時間</p>
-      </div>
-      <div class="price-card">
-        <p class="price-name">亀田関係者</p>
-        <p class="price-value">¥3,000</p>
-        <p class="price-unit">4時間</p>
-      </div>
-      <div class="price-card">
-        <p class="price-name">学生</p>
-        <p class="price-value">¥2,500</p>
-        <p class="price-unit">4時間</p>
-      </div>
-    </div>
-
-    <h3 class="price-heading">PRICE｜貸切利用</h3>
-    <div class="price-grid price-grid-2">
-      <div class="price-card">
-        <p class="price-name">平日貸切</p>
-        <p class="price-value">¥40,000</p>
-      </div>
-      <div class="price-card">
-        <p class="price-name">金・土・日・祝日貸切</p>
-        <p class="price-value">¥50,000</p>
-      </div>
-    </div>
-
-    <div class="checkin">
-      <h3 class="checkin-title">SMART CHECK-IN</h3>
-      <p class="checkin-lead">スマートフォンで完結する無人利用（導入予定）</p>
-      <ol class="checkin-steps">
-        <li>
-          <p class="step-num">01</p>
-          <p class="step-name">予約・事前決済</p>
-          <p class="step-desc">UnlockOS / Stripe</p>
-        </li>
-        <li>
-          <p class="step-num">02</p>
-          <p class="step-name">チェックイン・自動解錠</p>
-          <p class="step-desc">KEYVOX スマートロック</p>
-        </li>
-        <li>
-          <p class="step-num">03</p>
-          <p class="step-name">施設利用・チェックアウト</p>
-          <p class="step-desc">退館後は自動施錠・ALSOK警備</p>
-        </li>
-      </ol>
-    </div>
-    <p class="note">※ 料金・設備・システムは予定です。</p>
-  </section>
-
-  <!-- ===== 03 / SURF & BIKER FLOOR ===== -->
-  <section class="section" id="floor">
-    <p class="section-label">MRG / KAMOGAWA</p>
-    <h2 class="section-title"><span class="section-num">03 /</span> SURF &amp; BIKER FLOOR</h2>
-    <p class="section-catch">海のある暮らしと、バイカーの仲間時間が共存するフロア。</p>
-
-    <div class="floor-block">
-      <p class="floor-tag">3F&nbsp;&nbsp;SURF SHOP (SPLASH)</p>
-      <div class="floor-grid">
-        <figure class="floor-photo">
-          <img src="images/surf-shop.jpg" alt="SPLASHサーフショップ（完成イメージ）">
+      <div class="split">
+        <figure class="split-photo reveal">
+          <img src="images/garage.jpg" alt="屋内型バイクガレージの室内（完成イメージ）" loading="lazy">
           <figcaption>完成イメージ</figcaption>
         </figure>
-        <div class="floor-text">
-          <h3>SPLASHサーフショップ</h3>
+        <div class="split-body reveal">
+          <p class="lead">屋内型の月極バイクガレージ。大切な愛車の保管と、バイクを通じた仲間との交流を楽しめる空間へ。</p>
+          <ul class="price-list">
+            <li>
+              <span class="price-name">STANDARD</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥22,000</span>
+              <span class="price-unit">月額・予定料金</span>
+            </li>
+            <li>
+              <span class="price-name">PREMIUM</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥27,500</span>
+              <span class="price-unit">月額・予定料金</span>
+            </li>
+          </ul>
+          <p class="note">全10区画を計画。防犯設備・収納設備の導入を予定。</p>
+          <div class="security">
+            <p class="security-title">ALSOKによる会員認証・入退館管理を導入予定</p>
+            <ol class="flow">
+              <li>会員認証</li>
+              <li>解錠</li>
+              <li>出入庫</li>
+              <li>自動施錠・警備再開</li>
+            </ol>
+          </div>
+          <p class="disclaimer">※ 区画・設備・料金は開業前の計画です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 02 COMMUNITY LOUNGE ===== -->
+  <section class="section section-alt" id="lounge">
+    <span class="ghost ghost-right" aria-hidden="true">LOUNGE</span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-num">02</p>
+        <h2 class="section-title">COMMUNITY LOUNGE</h2>
+        <p class="section-catch">集う、遊ぶ、楽しむ。自由なレンタル空間。</p>
+        <p class="floor-tag">2F</p>
+      </div>
+      <figure class="wide-photo reveal">
+        <img src="images/lounge.jpg" alt="コミュニティラウンジ（完成イメージ）" loading="lazy">
+        <figcaption>完成イメージ</figcaption>
+      </figure>
+      <p class="lead lead-center reveal">ビリヤードや大型モニターを備えた交流スペースを計画。仲間との集まり、スポーツ観戦、料理教室や貸切イベントに。料理教室・スポーツ観戦・地域交流にも。</p>
+
+      <div class="price-columns reveal">
+        <div class="price-block">
+          <h3 class="price-heading">PRICE｜個人利用</h3>
+          <ul class="price-list">
+            <li>
+              <span class="price-name">一般</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥3,500</span>
+              <span class="price-unit">4時間</span>
+            </li>
+            <li>
+              <span class="price-name">亀田関係者</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥3,000</span>
+              <span class="price-unit">4時間</span>
+            </li>
+            <li>
+              <span class="price-name">学生</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥2,500</span>
+              <span class="price-unit">4時間</span>
+            </li>
+          </ul>
+        </div>
+        <div class="price-block">
+          <h3 class="price-heading">PRICE｜貸切利用</h3>
+          <ul class="price-list">
+            <li>
+              <span class="price-name">平日貸切</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥40,000</span>
+            </li>
+            <li>
+              <span class="price-name">金・土・日・祝日貸切</span>
+              <span class="price-dots" aria-hidden="true"></span>
+              <span class="price-value">¥50,000</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="checkin reveal">
+        <h3 class="checkin-title">SMART CHECK-IN</h3>
+        <p class="checkin-sub">スマートフォンで完結する無人利用（導入予定）</p>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <p class="step-name">予約・事前決済</p>
+            <p class="step-tool">UnlockOS / Stripe</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <p class="step-name">チェックイン・自動解錠</p>
+            <p class="step-tool">KEYVOX スマートロック</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <p class="step-name">施設利用・チェックアウト</p>
+            <p class="step-tool">退館後は自動施錠・ALSOK警備</p>
+          </li>
+        </ol>
+      </div>
+      <p class="disclaimer">※ 料金・設備・システムは予定です。</p>
+    </div>
+  </section>
+
+  <!-- ===== 03 SURF & BIKER FLOOR ===== -->
+  <section class="section" id="surf">
+    <span class="ghost" aria-hidden="true">SURF</span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-num">03</p>
+        <h2 class="section-title">SURF &amp; BIKER FLOOR</h2>
+        <p class="section-catch">海のある暮らしと、バイカーの仲間時間が共存するフロア。</p>
+      </div>
+
+      <article class="floor reveal">
+        <figure class="floor-photo">
+          <img src="images/surf-shop.jpg" alt="SPLASHサーフショップ（完成イメージ）" loading="lazy">
+          <figcaption>完成イメージ</figcaption>
+        </figure>
+        <div class="floor-body">
+          <p class="floor-tag">3F&nbsp;&nbsp;SURF SHOP (SPLASH)</p>
+          <h3 class="floor-title">SPLASHサーフショップ</h3>
           <p>サーフボード・ウェア・ギアの販売、メンテナンスや情報発信の拠点として展開。海のあるライフスタイルを提案します。</p>
         </div>
-      </div>
-    </div>
+      </article>
 
-    <div class="floor-block">
-      <p class="floor-tag">3F&nbsp;&nbsp;BIKER MEMBERS LOUNGE</p>
-      <div class="floor-grid">
+      <article class="floor floor-reverse reveal">
         <figure class="floor-photo">
-          <img src="images/biker-lounge.jpg" alt="バイカー会員専用休憩ラウンジ（完成イメージ）">
+          <img src="images/biker-lounge.jpg" alt="バイカー会員専用休憩ラウンジ（完成イメージ）" loading="lazy">
           <figcaption>完成イメージ</figcaption>
         </figure>
-        <div class="floor-text">
-          <h3>バイカー会員専用<br>休憩ラウンジ</h3>
+        <div class="floor-body">
+          <p class="floor-tag">3F&nbsp;&nbsp;BIKER MEMBERS LOUNGE</p>
+          <h3 class="floor-title">バイカー会員専用<br>休憩ラウンジ</h3>
           <p>バイカー会員が自由にくつろげる休憩・交流スペース。ツーリングの合間のリフレッシュや、仲間との情報交換にご利用いただけます。</p>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 
   <!-- ===== ACCESS & CONTACT ===== -->
-  <section class="section section-access" id="access">
-    <div class="access-box">
-      <div class="access-head">
-        <h2 class="access-title">ACCESS &amp; CONTACT</h2>
+  <section class="access" id="access">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-num">ACCESS</p>
+        <h2 class="section-title">ACCESS &amp; CONTACT</h2>
         <p class="access-open">2027年5月 オープン予定</p>
       </div>
-      <div class="access-body">
-        <p class="access-company">マリンロード開発株式会社</p>
+      <div class="access-grid reveal">
         <dl class="access-list">
+          <div class="access-row"><dt>運営</dt><dd>マリンロード開発株式会社</dd></div>
           <div class="access-row"><dt>Executive Producer</dt><dd>今村 清志</dd></div>
-          <div class="access-row"><dt>住所</dt><dd>〒296-0002 千葉県鴨川市前原12-5 MRG BLDG.</dd></div>
+          <div class="access-row"><dt>住所</dt><dd>〒296-0002<br>千葉県鴨川市前原12-5 MRG BLDG.</dd></div>
           <div class="access-row"><dt>TEL</dt><dd><a href="tel:09090017887">090-9001-7887</a></dd></div>
           <div class="access-row"><dt>E-mail</dt><dd><a href="mailto:k-imamura@marineroad-dev.com">k-imamura@marineroad-dev.com</a></dd></div>
         </dl>
-        <div class="line-box">
-          <img class="line-qr" src="images/line-qr.png" alt="LINE公式アカウント 友だち追加QRコード" width="160" height="160">
-          <div class="line-text">
-            <p class="line-title">LINE公式アカウント</p>
-            <p>QRコードを読み取って、友だち追加してください。最新情報やお問い合わせはこちらから。</p>
-          </div>
+        <div class="line-card">
+          <img class="line-qr" src="images/line-qr.png" alt="LINE公式アカウント 友だち追加QRコード" width="180" height="180">
+          <p class="line-title">LINE公式アカウント</p>
+          <p class="line-text">QRコードを読み取って、友だち追加してください。最新情報やお問い合わせはこちらから。</p>
         </div>
       </div>
+      <p class="disclaimer disclaimer-light">※ 掲載画像は完成イメージです。実際の施設・サービスとは異なる場合があります。</p>
     </div>
-    <p class="note">※ 掲載画像は完成イメージです。実際の施設・サービスとは異なる場合があります。</p>
   </section>
 
 </main>
 
-<!-- ===== Footer ===== -->
 <footer class="site-footer">
   <p class="footer-logo">MARINE ROAD GARAGE</p>
   <p class="footer-theme">MOTORCYCLE / SURF / COMMUNITY</p>
-  <nav class="footer-nav" aria-label="フッターナビゲーション">
-    <a href="#garage">Garage</a>
-    <a href="#lounge">Lounge</a>
-    <a href="#floor">Surf &amp; Biker</a>
-    <a href="#access">Access</a>
-  </nav>
-  <p class="footer-copy">© 2026 マリンロード開発株式会社</p>
+  <p class="copyright">© 2026 マリンロード開発株式会社</p>
 </footer>
 
 <script src="js/script.js"></script>
