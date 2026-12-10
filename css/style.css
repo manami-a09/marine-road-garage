@@ -304,34 +304,38 @@ a:focus-visible {
 @media (max-width: 700px) {
   .section { padding: var(--space-7) 0; }
   .access { padding: var(--space-7) 0; }
-  .ghost { font-size: 4.6rem; top: 24px; }
   .section-head { margin-bottom: var(--space-5); }
 }
 .section-alt { background: var(--bg-alt); }
 .ghost {
   position: absolute;
-  top: 36px;
-  left: -10px;
+  top: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: var(--wrap);
+  padding: 0 24px;
   font-family: var(--font-display);
   font-weight: 900;
-  font-size: clamp(5rem, 17vw, 13rem);
+  /* 単語が画面幅に必ず収まるサイズ（端で切れない） */
+  font-size: clamp(3.2rem, 11.5vw, 8.5rem);
   line-height: 1;
   letter-spacing: .02em;
   color: transparent;
-  -webkit-text-stroke: 1.5px rgba(196, 154, 92, .35);
+  -webkit-text-stroke: 1.5px rgba(196, 154, 92, .32);
   pointer-events: none;
   user-select: none;
   white-space: nowrap;
 }
-.ghost-right { left: auto; right: -10px; }
-.section-head { margin-bottom: 56px; }
+.ghost-right { text-align: right; }
+.section-head { margin-bottom: 56px; padding-top: clamp(56px, 9vw, 96px); }
 .section-num {
   font-family: var(--font-display);
   font-weight: 900;
   color: var(--gold);
   letter-spacing: .3em;
   font-size: .95rem;
-  margin-bottom: 10px;
+  margin-bottom: 28px;
 }
 .section-num::after {
   content: "";
@@ -573,6 +577,7 @@ figcaption {
   scroll-margin-top: var(--header-h);
 }
 .access .section-catch { color: var(--paper); }
+.access .section-head { padding-top: 0; }
 .access-open {
   font-size: clamp(1.1rem, 3vw, 1.4rem);
   font-weight: 900;
