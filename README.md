@@ -11,7 +11,8 @@ site/
     ├─ garage.jpg      バイクガレージ
     ├─ lounge.jpg      コミュニティラウンジ
     ├─ surf-shop.jpg   SPLASHサーフショップ
-    └─ biker-lounge.jpg バイカー会員専用休憩ラウンジ
+    ├─ biker-lounge.jpg バイカー会員専用休憩ラウンジ
+    └─ line-qr.png     LINE公式アカウント QRコード
 ```
 
 ## よくある修正
